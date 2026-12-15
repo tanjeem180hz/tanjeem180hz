@@ -91,13 +91,11 @@ Tauri • Android Studio • Git • GitHub • VS Code • Linux
 
 <br/>
 
-## `>_ ./contribution-game --mode=on` 🎮
+## `>_ ./contribution-graph` 🟩
 
 <div align="center">
 
-### 🟢 Contribution graph — game mode: **ON** 🎮
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tanjeem180hz&bg_color=000000&color=00ff9d&line=00ff9d&point=ffffff&area=true&hide_border=true&area_color=00ff9d" alt="activity graph"/>
+<img src="https://ghchart.rshah.org/00ff9d/tanjeem180hz" alt="contribution graph" width="100%"/>
 
 **🎯 Mission:** commit consistently, level up daily, keep the graph green. 🟩🟩🟩
 
