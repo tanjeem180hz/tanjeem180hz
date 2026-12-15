@@ -101,7 +101,7 @@ Tauri • Android Studio • Git • GitHub • VS Code • Linux
 
 <div align="center">
 
-<img src="assets/contribution-graph.svg" alt="Contribution graph" width="100%"/>
+<img src="https://ghchart.rshah.org/d4af37/tanjeem180hz" alt="tanjeem180hz contribution graph" width="100%"/>
 
 <img src="assets/motivation.svg" alt="Consistency beats intensity. Small commits every day build something great." width="82%"/>
 
