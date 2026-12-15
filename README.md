@@ -19,24 +19,34 @@
 
 ## `>_ whoami`
 
-```bash
-tanjeem@github:~$ cat profile.txt
+<div align="center">
 
- ┌────────────────────────────────────────────────────────┐
- │  NAME       : Muhammad Tanjeem                         │
- │  GITHUB     : @tanjeem180hz                            │
- │  EDUCATION  : B.Sc. in CSE, Daffodil Int'l University  │
- │  FOCUS      : Android • Programming • Web • Open Source   │
- │  MODE       : Learning in public, shipping in silence  │
- │  MOTTO      : Stay positive. Build. Improve. Repeat.   │
- └────────────────────────────────────────────────────────┘
+### 👋 Hi, I'm Muhammad Tanjeem
 
-tanjeem@github:~$ _
+**Computer Science student & software builder** — I turn ideas into clean, working products,
+from Android apps and Windows tools to web experiences. I learn in public, ship with care,
+and believe great software is built one honest commit at a time. 🟢
+
+![CSE](https://img.shields.io/badge/B.Sc.%20CSE-Daffodil%20International%20University-000000?style=for-the-badge&logo=googlescholar&logoColor=00ff9d)
+![Android](https://img.shields.io/badge/FOCUS-Android%20%7C%20Programming%20%7C%20Web-000000?style=for-the-badge&logo=android&logoColor=00ff9d)
+![Open Source](https://img.shields.io/badge/OPEN%20SOURCE-Building%20in%20Public-000000?style=for-the-badge&logo=github&logoColor=00ff9d)
+
+</div>
+
+```typescript
+const tanjeem = {
+  name:      "Muhammad Tanjeem",
+  username:  "@tanjeem180hz",
+  education: "B.Sc. in CSE — Daffodil International University",
+  focus:     ["Android Development", "Software Engineering", "Web", "Open Source"],
+  currently: "Building useful tools and leveling up every day",
+  motto:     "Stay positive. Build. Improve. Repeat.",
+};
 ```
 
 <div align="center">
 
-### 🌱 Every day is a new level — learn something, build something, help someone.
+🌱 *Every day is a new level — learn something, build something, help someone.*
 
 </div>
 
