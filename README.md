@@ -42,7 +42,7 @@ const tanjeem = {
 
 <div align="center">
 
-🌱 *Every day is a new level — learn something, build something, help someone.*
+<img src="assets/new-level.svg" alt="Every day is a new level. Learn something, build something, help someone." width="82%"/>
 
 </div>
 
