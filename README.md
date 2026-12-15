@@ -9,16 +9,12 @@
 
 <br/><br/>
 
-![Views](https://komarev.com/ghpvc/?username=tanjeem180hz&label=VISITORS&color=00ff9d&style=for-the-badge&labelColor=000000)
-![Followers](https://img.shields.io/github/followers/tanjeem180hz?label=FOLLOWERS&style=for-the-badge&color=00ff9d&labelColor=000000)
-
 </div>
 
-<br/>
 
-## `>_ whoami`
 
-```bash
+>_ whoami
+bash
 tanjeem@github:~$ cat profile.txt
 
  ┌──────────────────────────────────────────────────────┐
@@ -29,22 +25,32 @@ tanjeem@github:~$ cat profile.txt
  └──────────────────────────────────────────────────────┘
 
 tanjeem@github:~$ _
-```
 
-<br/>
 
-## `>_ ls ~/skills`
-
+>_ ls ~/skills
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=rust,tauri,androidstudio,git,github,vscode&theme=dark" alt="skills"/>
+Frontend
+
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="frontend"/>
+
+Backend
+
+<img src="https://skillicons.dev/icons?i=java,cs,rust&theme=dark" alt="backend"/>
+
+Database
+
+<img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" alt="database"/>
+
+Software
+
+<img src="https://skillicons.dev/icons?i=c,cpp,java,rust,tauri,androidstudio,git,github,vscode&theme=dark" alt="software"/>
 
 </div>
 
-<br/>
 
-## `>_ ./stats --live`
 
+>_ ./stats --live
 <div align="center">
 
 <img height="175" src="https://github-readme-stats.vercel.app/api?username=tanjeem180hz&show_icons=true&hide_border=false&bg_color=000000&border_color=00ff9d&title_color=00ff9d&icon_color=00ff9d&text_color=c9d1d9&ring_color=00ff9d" alt="stats"/>
@@ -56,15 +62,20 @@ tanjeem@github:~$ _
 
 </div>
 
-<br/>
 
-## `>_ ./connect.sh`
 
+>_ ./connect.sh
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GITHUB-tanjeem180hz-000000?style=for-the-badge&logo=github&logoColor=00ff9d)](https://github.com/tanjeem180hz)
+[
 
-<br/>
+img.shields.io
+
+GITHUB-tanjeem180hz-000000
+
+](https://github.com/tanjeem180hz)
+
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=4000&pause=1500&color=8B949E&background=00000000&center=true&vCenter=true&width=500&height=30&lines=Thanks+for+visiting.+Connection+closed.+%5BOK%5D" alt="bye" />
 
