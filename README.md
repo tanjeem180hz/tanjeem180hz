@@ -26,7 +26,7 @@ tanjeem@github:~$ cat profile.txt
  │  NAME       : Muhammad Tanjeem                         │
  │  GITHUB     : @tanjeem180hz                            │
  │  EDUCATION  : B.Sc. in CSE, Daffodil Int'l University  │
- │  FOCUS      : Android • Software • Web • Open Source   │
+ │  FOCUS      : Android • Programming • Web • Open Source   │
  │  MODE       : Learning in public, shipping in silence  │
  │  MOTTO      : Stay positive. Build. Improve. Repeat.   │
  └────────────────────────────────────────────────────────┘
@@ -46,7 +46,7 @@ tanjeem@github:~$ _
 
 <div align="center">
 
-| 🎨 Frontend | ⚙️ Backend | 🗄️ Database | 💻 Software |
+| 🎨 Frontend | ⚙️ Backend | 🗄️ Database | 🧠 Programming Languages |
 |:---:|:---:|:---:|:---:|
 | <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="frontend"/> | <img src="https://skillicons.dev/icons?i=java,cs,rust&theme=dark" alt="backend"/> | <img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" alt="database"/> | <img src="https://skillicons.dev/icons?i=c,cpp,java,rust&theme=dark" alt="software"/> |
 | HTML • CSS • JavaScript | Java • C# • Rust | MySQL • SQLite | C • C++ • Java • Rust |
