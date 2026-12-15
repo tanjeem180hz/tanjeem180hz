@@ -1,7 +1,7 @@
 <!-- ============ HEADER ============ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1e1040,100:22d3ee&height=220&section=header&text=%3E_%20TANJEEM&fontSize=64&fontColor=22d3ee&fontAlignY=38&desc=root%40tanjeem180hz%3A~%23%20building%20things%20that%20work&descAlignY=62&descSize=18&descColor=c9d1d9" width="100%" alt="header"/>
+<img src="assets/header.svg" width="100%" alt="Tanjeem — Hologram Rings header"/>
 
 <a href="https://github.com/tanjeem180hz">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=22D3EE&background=0a061800&center=true&vCenter=true&width=700&height=40&lines=Initializing+Muhammad+Tanjeem...;CSE+%40+Daffodil+International+University;Code.+Break.+Fix.+Repeat.;Building+positive+software%2C+one+commit+at+a+time+%F0%9F%9F%A2;Welcome+to+my+terminal+%F0%9F%9A%80" alt="typing" />
