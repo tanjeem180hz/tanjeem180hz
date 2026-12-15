@@ -1,17 +1,17 @@
 <!-- ============ HEADER ============ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:03140d,100:00ff9d&height=220&section=header&text=%3E_%20TANJEEM&fontSize=64&fontColor=00ff9d&fontAlignY=38&desc=root%40tanjeem180hz%3A~%23%20building%20things%20that%20work&descAlignY=62&descSize=18&descColor=c9d1d9" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1e1040,100:22d3ee&height=220&section=header&text=%3E_%20TANJEEM&fontSize=64&fontColor=22d3ee&fontAlignY=38&desc=root%40tanjeem180hz%3A~%23%20building%20things%20that%20work&descAlignY=62&descSize=18&descColor=c9d1d9" width="100%" alt="header"/>
 
 <a href="https://github.com/tanjeem180hz">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=00FF9D&background=00000000&center=true&vCenter=true&width=700&height=40&lines=Initializing+Muhammad+Tanjeem...;CSE+%40+Daffodil+International+University;Code.+Break.+Fix.+Repeat.;Building+positive+software%2C+one+commit+at+a+time+%F0%9F%9F%A2;Welcome+to+my+terminal+%F0%9F%9A%80" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=22D3EE&background=0a061800&center=true&vCenter=true&width=700&height=40&lines=Initializing+Muhammad+Tanjeem...;CSE+%40+Daffodil+International+University;Code.+Break.+Fix.+Repeat.;Building+positive+software%2C+one+commit+at+a+time+%F0%9F%9F%A2;Welcome+to+my+terminal+%F0%9F%9A%80" alt="typing" />
 </a>
 
 <br/><br/>
 
-![Views](https://komarev.com/ghpvc/?username=tanjeem180hz&label=VISITORS&color=00ff9d&style=for-the-badge&labelColor=000000)
-![Followers](https://img.shields.io/github/followers/tanjeem180hz?label=FOLLOWERS&style=for-the-badge&color=00ff9d&labelColor=000000)
-![Status](https://img.shields.io/badge/STATUS-BUILDING%20IN%20PUBLIC-000000?style=for-the-badge&logo=github&logoColor=00ff9d)
+![Views](https://komarev.com/ghpvc/?username=tanjeem180hz&label=VISITORS&color=22d3ee&style=for-the-badge&labelColor=0a0618)
+![Followers](https://img.shields.io/github/followers/tanjeem180hz?label=FOLLOWERS&style=for-the-badge&color=22d3ee&labelColor=0a0618)
+![Status](https://img.shields.io/badge/STATUS-BUILDING%20IN%20PUBLIC-0a0618?style=for-the-badge&logo=github&logoColor=22d3ee)
 
 </div>
 
@@ -27,9 +27,9 @@
 from Android apps and Windows tools to web experiences. I learn in public, ship with care,
 and believe great software is built one honest commit at a time. 🟢
 
-![CSE](https://img.shields.io/badge/B.Sc.%20CSE-Daffodil%20International%20University-000000?style=for-the-badge&logo=googlescholar&logoColor=00ff9d)
-![Android](https://img.shields.io/badge/FOCUS-Android%20%7C%20Programming%20%7C%20Web-000000?style=for-the-badge&logo=android&logoColor=00ff9d)
-![Open Source](https://img.shields.io/badge/OPEN%20SOURCE-Building%20in%20Public-000000?style=for-the-badge&logo=github&logoColor=00ff9d)
+![CSE](https://img.shields.io/badge/B.Sc.%20CSE-Daffodil%20International%20University-0a0618?style=for-the-badge&logo=googlescholar&logoColor=22d3ee)
+![Android](https://img.shields.io/badge/FOCUS-Android%20%7C%20Programming%20%7C%20Web-0a0618?style=for-the-badge&logo=android&logoColor=22d3ee)
+![Open Source](https://img.shields.io/badge/OPEN%20SOURCE-Building%20in%20Public-0a0618?style=for-the-badge&logo=github&logoColor=22d3ee)
 
 </div>
 
@@ -78,10 +78,10 @@ Tauri • Android Studio • Git • GitHub • VS Code • Linux
 <div align="center">
 
 <a href="https://github.com/tanjeem180hz/180HzSetupHub">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=tanjeem180hz&repo=180HzSetupHub&bg_color=000000&border_color=00ff9d&title_color=00ff9d&icon_color=00ff9d&text_color=c9d1d9" alt="180Hz SetupHub"/>
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=tanjeem180hz&repo=180HzSetupHub&bg_color=0a0618&border_color=22d3ee&title_color=22d3ee&icon_color=22d3ee&text_color=c9d1d9" alt="180Hz SetupHub"/>
 </a>
 <a href="https://github.com/tanjeem180hz/180hz_video-downloader">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=tanjeem180hz&repo=180hz_video-downloader&bg_color=000000&border_color=00ff9d&title_color=00ff9d&icon_color=00ff9d&text_color=c9d1d9" alt="180hz Video Downloader"/>
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=tanjeem180hz&repo=180hz_video-downloader&bg_color=0a0618&border_color=22d3ee&title_color=22d3ee&icon_color=22d3ee&text_color=c9d1d9" alt="180hz Video Downloader"/>
 </a>
 
 </div>
@@ -92,16 +92,16 @@ Tauri • Android Studio • Git • GitHub • VS Code • Linux
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=tanjeem180hz&show_icons=true&hide_border=false&bg_color=000000&border_color=00ff9d&title_color=00ff9d&icon_color=00ff9d&text_color=c9d1d9&ring_color=00ff9d" alt="stats"/>
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanjeem180hz&layout=compact&hide_border=false&bg_color=000000&border_color=00ff9d&title_color=00ff9d&text_color=c9d1d9" alt="langs"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=tanjeem180hz&show_icons=true&hide_border=false&bg_color=0a0618&border_color=22d3ee&title_color=22d3ee&icon_color=22d3ee&text_color=c9d1d9&ring_color=22d3ee" alt="stats"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanjeem180hz&layout=compact&hide_border=false&bg_color=0a0618&border_color=22d3ee&title_color=22d3ee&text_color=c9d1d9" alt="langs"/>
 
-<img src="https://streak-stats.demolab.com/?user=tanjeem180hz&background=000000&border=00ff9d&ring=00ff9d&fire=00ff9d&currStreakLabel=00ff9d&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=00ff9d33" alt="streak"/>
+<img src="https://streak-stats.demolab.com/?user=tanjeem180hz&background=0a0618&border=7c3aed&ring=22d3ee&fire=22d3ee&currStreakLabel=22d3ee&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=22d3ee33" alt="streak"/>
 
 </div>
 
 <br/>
 
-## `>_ ./contribution-graph` 🟩
+## `>_ ./contribution-graph` 💜
 
 <div align="center">
 
@@ -117,7 +117,7 @@ Tauri • Android Studio • Git • GitHub • VS Code • Linux
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GITHUB-tanjeem180hz-000000?style=for-the-badge&logo=github&logoColor=00ff9d)](https://github.com/tanjeem180hz)
+[![GitHub](https://img.shields.io/badge/GITHUB-tanjeem180hz-0a0618?style=for-the-badge&logo=github&logoColor=22d3ee)](https://github.com/tanjeem180hz)
 
 <br/>
 
@@ -125,8 +125,8 @@ Tauri • Android Studio • Git • GitHub • VS Code • Linux
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=4000&pause=1500&color=8B949E&background=00000000&center=true&vCenter=true&width=560&height=30&lines=Thanks+for+visiting.+Stay+positive+%F0%9F%9F%A2;Connection+closed.+%5BOK%5D" alt="bye" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=4000&pause=1500&color=8B949E&background=0a061800&center=true&vCenter=true&width=560&height=30&lines=Thanks+for+visiting.+Stay+positive+%F0%9F%9F%A2;Connection+closed.+%5BOK%5D" alt="bye" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9d,50:03140d,100:000000&height=100&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:1e1040,100:000000&height=100&section=footer" width="100%" alt="footer"/>
 
 </div>
