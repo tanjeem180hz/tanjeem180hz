@@ -21,7 +21,7 @@
 
 <div align="center">
 
-<img src="assets/whoami-montserrat.svg" alt="Hi, I'm Muhammad Tanjeem — CSE student. I build Android apps, Windows tools and web experiences." width="88%"/>
+<img src="assets/whoami-montserrat-v2.svg" alt="Hi, I'm Muhammad Tanjeem — CSE student. I build Android apps, Windows tools and web experiences." width="88%"/>
 
 ![CSE](https://img.shields.io/badge/B.Sc.%20CSE-Daffodil%20International%20University-0a0618?style=for-the-badge&logo=googlescholar&logoColor=22d3ee)
 ![Android](https://img.shields.io/badge/FOCUS-Android%20%7C%20Programming%20%7C%20Web-0a0618?style=for-the-badge&logo=android&logoColor=22d3ee)
