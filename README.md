@@ -67,8 +67,8 @@ Tauri • Android Studio • Git • GitHub • VS Code • Linux
 
 <div align="center">
 
-<a href="https://github.com/tanjeem180hz/Dead-Sleep">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=tanjeem180hz&repo=Dead-Sleep&bg_color=000000&border_color=00ff9d&title_color=00ff9d&icon_color=00ff9d&text_color=c9d1d9" alt="Dead Sleep"/>
+<a href="https://github.com/tanjeem180hz/180HzSetupHub">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=tanjeem180hz&repo=180HzSetupHub&bg_color=000000&border_color=00ff9d&title_color=00ff9d&icon_color=00ff9d&text_color=c9d1d9" alt="180Hz SetupHub"/>
 </a>
 <a href="https://github.com/tanjeem180hz/180hz_video-downloader">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=tanjeem180hz&repo=180hz_video-downloader&bg_color=000000&border_color=00ff9d&title_color=00ff9d&icon_color=00ff9d&text_color=c9d1d9" alt="180hz Video Downloader"/>
