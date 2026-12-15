@@ -107,7 +107,7 @@ Tauri • Android Studio • Git • GitHub • VS Code • Linux
 
 <img src="assets/contribution-graph.svg" alt="Contribution graph" width="100%"/>
 
-**🚀 Consistency beats intensity** — small commits every day build something great. *Keep going, keep growing.* 🟩
+<img src="assets/motivation.svg" alt="Consistency beats intensity. Small commits every day build something great." width="82%"/>
 
 </div>
 
