@@ -107,7 +107,7 @@ Tauri • Android Studio • Git • GitHub • VS Code • Linux
 
 <img src="assets/contribution-graph.svg" alt="Contribution graph" width="100%"/>
 
-**🎯 Mission:** commit consistently, level up daily, keep the graph green. 🟩🟩🟩
+**🚀 Consistency beats intensity** — small commits every day build something great. *Keep going, keep growing.* 🟩
 
 </div>
 
