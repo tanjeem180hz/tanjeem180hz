@@ -101,11 +101,11 @@ Tauri • Android Studio • Git • GitHub • VS Code • Linux
 
 <br/>
 
-## `>_ ./contribution-graph` 🟩
+## `>_ ./contribution-momentum` 📈
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/00ff9d/tanjeem180hz" alt="contribution graph" width="100%"/>
+<img src="assets/contribution-momentum.svg" alt="Contribution momentum chart" width="100%"/>
 
 **🎯 Mission:** commit consistently, level up daily, keep the graph green. 🟩🟩🟩
 
