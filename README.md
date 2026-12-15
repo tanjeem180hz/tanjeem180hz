@@ -21,11 +21,9 @@
 
 <div align="center">
 
-### 👋 Hi, I'm Muhammad Tanjeem
+### Hi, I'm Muhammad Tanjeem
 
-**Computer Science student & software builder** — I turn ideas into clean, working products,
-from Android apps and Windows tools to web experiences. I learn in public, ship with care,
-and believe great software is built one honest commit at a time. 🟢
+CSE student. I build Android apps, Windows tools and web experiences.
 
 ![CSE](https://img.shields.io/badge/B.Sc.%20CSE-Daffodil%20International%20University-0a0618?style=for-the-badge&logo=googlescholar&logoColor=22d3ee)
 ![Android](https://img.shields.io/badge/FOCUS-Android%20%7C%20Programming%20%7C%20Web-0a0618?style=for-the-badge&logo=android&logoColor=22d3ee)
