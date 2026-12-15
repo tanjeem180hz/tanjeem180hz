@@ -1,7 +1,7 @@
 <!-- ============ HEADER ============ -->
 <div align="center">
 
-<img src="assets/header-burgundy-blue.svg" width="100%" alt="Tanjeem — Hologram Rings header"/>
+<img src="assets/header-burgundy-blue-v2.svg" width="100%" alt="Tanjeem — Hologram Rings header"/>
 
 <a href="https://github.com/tanjeem180hz">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=22D3EE&background=0a061800&center=true&vCenter=true&width=700&height=40&lines=Initializing+Muhammad+Tanjeem...;CSE+%40+Daffodil+International+University;Code.+Break.+Fix.+Repeat.;Building+positive+software%2C+one+commit+at+a+time+%F0%9F%9F%A2;Welcome+to+my+terminal+%F0%9F%9A%80" alt="typing" />
