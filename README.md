@@ -13,12 +13,6 @@
 ![Followers](https://img.shields.io/github/followers/tanjeem180hz?label=FOLLOWERS&style=for-the-badge&color=22d3ee&labelColor=0a0618)
 ![Status](https://img.shields.io/badge/STATUS-BUILDING%20IN%20PUBLIC-0a0618?style=for-the-badge&logo=github&logoColor=22d3ee)
 
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/muhammad-tanjeem-40b2853a6/">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="36" height="36" alt="LinkedIn"/>
-</a>
-
 </div>
 
 <br/>
@@ -120,6 +114,12 @@ Tauri • Android Studio • Git • GitHub • VS Code • Linux
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GITHUB-tanjeem180hz-0a0618?style=for-the-badge&logo=github&logoColor=22d3ee)](https://github.com/tanjeem180hz) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-Muhammad%20Tanjeem-0a0618?style=for-the-badge&logo=linkedin&logoColor=22d3ee)](https://www.linkedin.com/in/muhammad-tanjeem-40b2853a6/) [![Facebook](https://img.shields.io/badge/FACEBOOK-pbpb4709-0a0618?style=for-the-badge&logo=facebook&logoColor=22d3ee)](https://www.facebook.com/pbpb4709) [![Instagram](https://img.shields.io/badge/INSTAGRAM-tanjeem__180hz-0a0618?style=for-the-badge&logo=instagram&logoColor=22d3ee)](https://www.instagram.com/tanjeem_180hz)
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/muhammad-tanjeem-40b2853a6/">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="36" height="36" alt="LinkedIn"/>
+</a>
 
 <br/>
 
