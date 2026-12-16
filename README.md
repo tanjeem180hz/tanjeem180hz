@@ -13,6 +13,12 @@
 ![Followers](https://img.shields.io/github/followers/tanjeem180hz?label=FOLLOWERS&style=for-the-badge&color=22d3ee&labelColor=0a0618)
 ![Status](https://img.shields.io/badge/STATUS-BUILDING%20IN%20PUBLIC-0a0618?style=for-the-badge&logo=github&logoColor=22d3ee)
 
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/muhammad-tanjeem-40b2853a6/">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="36" height="36" alt="LinkedIn"/>
+</a>
+
 </div>
 
 <br/>
