@@ -113,7 +113,7 @@ Tauri • Android Studio • Git • GitHub • VS Code • Linux
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GITHUB-tanjeem180hz-0a0618?style=for-the-badge&logo=github&logoColor=22d3ee)](https://github.com/tanjeem180hz) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-Muhammad%20Tanjeem-0a0618?style=for-the-badge&logo=linkedin&logoColor=22d3ee)](https://www.linkedin.com/in/muhammad-tanjeem-40b2853a6/)
+[![GitHub](https://img.shields.io/badge/GITHUB-tanjeem180hz-0a0618?style=for-the-badge&logo=github&logoColor=22d3ee)](https://github.com/tanjeem180hz) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-Muhammad%20Tanjeem-0a0618?style=for-the-badge&logo=linkedin&logoColor=22d3ee)](https://www.linkedin.com/in/muhammad-tanjeem-40b2853a6/) [![Facebook](https://img.shields.io/badge/FACEBOOK-pbpb4709-0a0618?style=for-the-badge&logo=facebook&logoColor=22d3ee)](https://www.facebook.com/pbpb4709) [![Instagram](https://img.shields.io/badge/INSTAGRAM-tanjeem__180hz-0a0618?style=for-the-badge&logo=instagram&logoColor=22d3ee)](https://www.instagram.com/tanjeem_180hz)
 
 <br/>
 
