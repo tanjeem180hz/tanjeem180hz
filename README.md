@@ -33,7 +33,7 @@ const tanjeem = {
 
 <br/>
 
-## `>_ ./contribution-graph` 💜
+## `>_ ./contribution-graph` 
 
 <div align="center">
 
