@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Muhammad Tanjeem — AI Engineering | Cybersecurity | Web Networking" width="100%"/><a href="https://github.com/tanjeem180hz">
+<img src="./assets/banner-motive.png" alt="Muhammad Tanjeem — AI Engineering | Cybersecurity | Web Networking" width="100%"/><a href="https://github.com/tanjeem180hz">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=22D3EE&background=0A061800&center=true&vCenter=true&width=700&height=40&lines=Initializing+tanjeem180hz...;Muhammad+Tanjeem+%7C+CSE+%40+DIU;Code.+Break.+Fix.+Repeat.;Building+positive+software+for+the+world;Welcome+to+my+terminal" alt="typing" />
 </a>
 
