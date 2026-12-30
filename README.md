@@ -1,13 +1,13 @@
 <div align="center">
 
 <a href="https://github.com/tanjeem180hz">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=22D3EE&background=0A061800&center=true&vCenter=true&width=700&height=48&lines=Hi+%F0%9F%91%8B+I'm+Muhammad+Tanjeem;CSE+%40+Daffodil+International+University;Code.+Break.+Fix.+Repeat.;Building+positive+software+for+the+world+%F0%9F%8C%8D;Welcome+to+my+terminal" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=22D3EE&background=0A061800&center=true&vCenter=true&width=700&height=40&lines=Initializing+tanjeem180hz...;Muhammad+Tanjeem+%7C+CSE+%40+DIU;Code.+Break.+Fix.+Repeat.;Building+positive+software+for+the+world;Welcome+to+my+terminal" alt="typing" />
 </a>
 
 <br/><br/>
 
 ![Views](https://komarev.com/ghpvc/?username=tanjeem180hz&label=VISITORS&color=22d3ee&style=for-the-badge&labelColor=0a0618)
-![Followers](https://img.shields.io/github/followers/tanjeem180hz?label=FOLLOWERS&style=for-the-badge&color=7c3aed&labelColor=0a0618)
+![Followers](https://img.shields.io/github/followers/tanjeem180hz?label=FOLLOWERS&style=for-the-badge&color=22d3ee&labelColor=0a0618)
 ![Status](https://img.shields.io/badge/STATUS-BUILDING%20IN%20PUBLIC-0a0618?style=for-the-badge&logo=rocket&logoColor=22d3ee&labelColor=0a0618)
 
 </div>
@@ -27,7 +27,7 @@ const tanjeem = {
 
 <div align="center">
 
-<img src="assets/new-level.svg" alt="Every day is a new level. Learn something, build something, help someone." width="92%"/>
+<img src="assets/new-level.svg" alt="Every day is a new level. Learn something, build something, help someone." width="82%"/>
 
 </div>
 
@@ -39,33 +39,34 @@ const tanjeem = {
 
 <img src="./profile-3d-contrib/profile-180hz.svg" alt="3D contribution graph" width="100%"/>
 
-<img src="assets/motivation.svg" alt="Consistency beats intensity. Small commits every day build something great." width="92%"/>
+<img src="assets/motivation.svg" alt="Consistency beats intensity. Small commits every day build something great." width="82%"/>
 
 </div>
 
 <br/>
 
-## `>_ connect --with-me` 🤝
+## `>_ ./connect.sh`
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/tanjeem180hz"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a0618?style=for-the-badge&logo=linkedin&logoColor=22d3ee" alt="LinkedIn"/></a>
-<a href="https://tanjeem180hz.github.io/Portfolio-180Hz/"><img src="https://img.shields.io/badge/Portfolio-Visit-0a0618?style=for-the-badge&logo=googlechrome&logoColor=a78bfa" alt="Portfolio"/></a>
-<a href="mailto:tanjeem180hz@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-0a0618?style=for-the-badge&logo=gmail&logoColor=22d3ee" alt="Email"/></a>
-<a href="https://github.com/tanjeem180hz?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-0a0618?style=for-the-badge&logo=github&logoColor=a78bfa" alt="Projects"/></a>
+[![GitHub](https://img.shields.io/badge/GITHUB-tanjeem180hz-0a0618?style=for-the-badge&logo=github&logoColor=22d3ee)](https://github.com/tanjeem180hz) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-Muhammad%20Tanjeem-0a0618?style=for-the-badge&logo=linkedin&logoColor=22d3ee)](https://www.linkedin.com/in/muhammad-tanjeem-40b2853a6/) [![Facebook](https://img.shields.io/badge/FACEBOOK-pbpb4709-0a0618?style=for-the-badge&logo=facebook&logoColor=22d3ee)](https://www.facebook.com/pbpb4709) [![Instagram](https://img.shields.io/badge/INSTAGRAM-tanjeem__180hz-0a0618?style=for-the-badge&logo=instagram&logoColor=22d3ee)](https://www.instagram.com/tanjeem__180hz)
 
-</div>
+<br/><br/>
 
-<br/>
-
-<div align="center">
-
-> "First, solve the problem. Then, write the code." — *John Johnson*
-
-<a href="https://github.com/tanjeem180hz">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2500&pause=800&color=A78BFA&background=0A061800&center=true&vCenter=true&width=650&height=36&lines=Thanks+for+stopping+by+%E2%9C%A8;Let's+build+something+amazing+together+%F0%9F%9A%80" alt="thanks" />
+<a href="https://www.linkedin.com/in/muhammad-tanjeem-40b2853a6/">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="36" height="36" alt="LinkedIn">
 </a>
 
-</div>
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0618,50:5b21b6,100:22d3ee&height=90&section=footer" width="100%" alt="footer"/>
+> *"First, solve the problem. Then, write the code."* — John Johnson
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=4000&pause=1500&color=8B949E&background=0A061800&center=true&vCenter=true&width=560&height=30&lines=Thanks+for+visiting.+Stay+positive+%F0%9F%9A%80;Connection+closed.+%5BEOF%5D" alt="bye" />
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:1e1040,100:000000&height=100&section=footer" width="100%" alt="footer"/>
+
+</div>
