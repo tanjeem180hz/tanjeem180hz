@@ -4,15 +4,11 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=22D3EE&background=0A061800&center=true&vCenter=true&width=700&height=40&lines=Initializing+tanjeem180hz...;Muhammad+Tanjeem+%7C+CSE+%40+DIU;Code.+Break.+Fix.+Repeat.;Building+positive+software+for+the+world;Welcome+to+my+terminal" alt="typing" />
 </a>
 
-<br/><br/>
-
-![Views](https://komarev.com/ghpvc/?username=tanjeem180hz&label=VISITORS&color=22d3ee&style=for-the-badge&labelColor=0a0618)
-![Followers](https://img.shields.io/github/followers/tanjeem180hz?label=FOLLOWERS&style=for-the-badge&color=22d3ee&labelColor=0a0618)
-![Status](https://img.shields.io/badge/STATUS-BUILDING%20IN%20PUBLIC-0a0618?style=for-the-badge&logo=rocket&logoColor=22d3ee&labelColor=0a0618)
-
 </div>
 
 <br/>
+
+## `>_ whoami`
 
 ```typescript
 const tanjeem = {
@@ -27,13 +23,15 @@ const tanjeem = {
 
 <div align="center">
 
-<img src="assets/new-level.svg" alt="Every day is a new level. Learn something, build something, help someone." width="82%"/>
+![Views](https://komarev.com/ghpvc/?username=tanjeem180hz&label=VISITORS&color=22d3ee&style=for-the-badge&labelColor=0a0618)
+![Followers](https://img.shields.io/github/followers/tanjeem180hz?label=FOLLOWERS&style=for-the-badge&color=22d3ee&labelColor=0a0618)
+![Status](https://img.shields.io/badge/STATUS-BUILDING%20IN%20PUBLIC-0a0618?style=for-the-badge&logo=rocket&logoColor=22d3ee&labelColor=0a0618)
 
 </div>
 
 <br/>
 
-## `>_ ./contribution-graph` 
+## `>_ ./contribution-graph` 💜
 
 <div align="center">
 
