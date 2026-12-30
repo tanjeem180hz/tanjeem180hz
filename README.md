@@ -101,7 +101,7 @@ Tauri • Android Studio • Git • GitHub • VS Code • Linux
 
 <div align="center">
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%"/>
+<img src="./profile-3d-contrib/profile-180hz.svg" alt="3D contribution graph" width="100%"/>
 
 <img src="assets/motivation.svg" alt="Consistency beats intensity. Small commits every day build something great." width="82%"/>
 
