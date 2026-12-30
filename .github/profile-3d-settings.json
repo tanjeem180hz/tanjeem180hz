@@ -1,0 +1,14 @@
+{
+  "type": "season",
+  "fileName": "profile-180hz.svg",
+  "backgroundColor": "#0a0618",
+  "foregroundColor": "#c9d1d9",
+  "strongColor": "#d4af37",
+  "weakColor": "#8b949e",
+  "radarColor": "#22d3ee",
+  "growingAnimation": true,
+  "contribColors1": ["#17122b", "#3b2a6b", "#5b21b6", "#7c3aed", "#a78bfa"],
+  "contribColors2": ["#0b1e2a", "#155e75", "#0e7490", "#0891b2", "#22d3ee"],
+  "contribColors3": ["#2a0f1c", "#5c1a2e", "#7f1d3a", "#b45309", "#d4af37"],
+  "contribColors4": ["#111827", "#1e3a5f", "#2563eb", "#38bdf8", "#bae6fd"]
+}
