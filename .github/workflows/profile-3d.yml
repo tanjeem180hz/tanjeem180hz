@@ -19,6 +19,27 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: .github/profile-3d-settings.json
+      - name: Make 3D animation loop continuously
+        run: |
+          python3 - <<'PY'
+          import re
+          path = "profile-3d-contrib/profile-180hz.svg"
+          svg = open(path, encoding="utf-8").read()
+          def fix_tag(match):
+              tag = match.group(0)
+              def fix_values(m):
+                  parts = m.group(1).split(";")
+                  if len(parts) == 2:
+                      return 'values="%s;%s;%s"' % (parts[0], parts[1], parts[0])
+                  return m.group(0)
+              tag = re.sub(r'values="([^"]*)"', fix_values, tag)
+              tag = re.sub(r'dur="[^"]*"', 'dur="4s"', tag)
+              tag = re.sub(r'repeatCount="[^"]*"', 'repeatCount="indefinite"', tag)
+              return tag
+          svg = re.sub(r'<animate(?:Transform)?\b[^>]*>', fix_tag, svg)
+          open(path, "w", encoding="utf-8").write(svg)
+          print("continuous animation applied")
+          PY
       - name: Commit & Push
         run: |
           git config user.name github-actions
