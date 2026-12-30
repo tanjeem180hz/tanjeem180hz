@@ -15,7 +15,7 @@ const tanjeem = {
   name:      "Muhammad Tanjeem",
   username:  "@tanjeem180hz",
   education: "B.Sc. in CSE — Daffodil International University",
-  focus:     ["Android Development", "Software Engineering", "Web", "Open Source"],
+  focus:     ["AI Engineering", "Cybersecurity", "Web Networking", "Exploring Everything", "Continuous Learning"],
   currently: "Building useful tools and leveling up every day",
   motto:     "Stay positive. Build. Improve. Repeat.",
 };
