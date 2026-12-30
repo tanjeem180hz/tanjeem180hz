@@ -51,22 +51,4 @@ const tanjeem = {
 
 [![GitHub](https://img.shields.io/badge/GITHUB-tanjeem180hz-0a0618?style=for-the-badge&logo=github&logoColor=22d3ee)](https://github.com/tanjeem180hz) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-Muhammad%20Tanjeem-0a0618?style=for-the-badge&logo=linkedin&logoColor=22d3ee)](https://www.linkedin.com/in/muhammad-tanjeem-40b2853a6/) [![Facebook](https://img.shields.io/badge/FACEBOOK-pbpb4709-0a0618?style=for-the-badge&logo=facebook&logoColor=22d3ee)](https://www.facebook.com/pbpb4709) [![Instagram](https://img.shields.io/badge/INSTAGRAM-tanjeem__180hz-0a0618?style=for-the-badge&logo=instagram&logoColor=22d3ee)](https://www.instagram.com/tanjeem__180hz)
 
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/muhammad-tanjeem-40b2853a6/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="36" height="36" alt="LinkedIn">
-</a>
-
-<br/>
-
-> *"First, solve the problem. Then, write the code."* — John Johnson
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=4000&pause=1500&color=8B949E&background=0A061800&center=true&vCenter=true&width=560&height=30&lines=Thanks+for+visiting.+Stay+positive+%F0%9F%9A%80;Connection+closed.+%5BEOF%5D" alt="bye" />
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:1e1040,100:000000&height=100&section=footer" width="100%" alt="footer"/>
-
 </div>
