@@ -23,7 +23,7 @@ jobs:
         run: |
           python3 - <<'PY'
           import re
-          path = "profile-3d-contrib/profile-180hz.svg"
+          path = "profile-3d-contrib/profile-180hz-animated.svg"
           svg = open(path, encoding="utf-8").read()
           def fix_tag(match):
               tag = match.group(0)
